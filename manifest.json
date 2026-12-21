@@ -22,8 +22,8 @@
       "destination": "README.md",
       "install": true,
       "mode": "0644",
-      "sha256": "a76ab04801770d4c14cc1281bff630d4ab8390e9564b1e118132d54dc3b32bad",
-      "size": 1718,
+      "sha256": "be3e21cf0cf3fe2d2142dabe854239af417ac7fb38a199305d8591b1c2889fdc",
+      "size": 1456,
       "source": "README.md"
     },
     {
@@ -126,8 +126,8 @@
       "destination": "item.toml",
       "install": true,
       "mode": "0644",
-      "sha256": "e7fa4e5405101dfb7260da7234d7ae4c622aac6d4206a6653930748c5d247c8c",
-      "size": 3177,
+      "sha256": "da6a2deffdaf5238003731f8918de9ac4abe83f12d5ac1342428bbe9d40b0dd5",
+      "size": 2883,
       "source": "item.toml"
     },
     {
@@ -137,14 +137,6 @@
       "sha256": "ed49679f9b0530f014e9419457f38ba956ec4e40b61fe01a52f3a87a1b285e86",
       "size": 7112,
       "source": "preview.webp"
-    },
-    {
-      "destination": "qml/Scene.qml",
-      "install": true,
-      "mode": "0644",
-      "sha256": "a77ad3f93ba91f6c4ca3eb102e67ade6716cac4e1e945ece66f75f2f644f7883",
-      "size": 418,
-      "source": "qml/Scene.qml"
     },
     {
       "destination": "qml/components/bar/yami/Main.qml",
@@ -286,7 +278,7 @@
   "id": "yami",
   "parts": {
     "bar": {
-      "bytes": 7899645,
+      "bytes": 7899089,
       "files": [
         "data/fonts/DotGothic16-Regular.ttf",
         "data/fonts/OFL-dotgothic16.txt",
@@ -299,13 +291,13 @@
       ]
     },
     "clipboard/yami-clipboard": {
-      "bytes": 12602,
+      "bytes": 12046,
       "files": [
         "qml/components/clipboard/yami-clipboard/Main.qml"
       ]
     },
     "core": {
-      "bytes": 8127,
+      "bytes": 7571,
       "files": [
         "LICENSE",
         "PROVENANCE.txt",
@@ -314,7 +306,7 @@
       ]
     },
     "desktop": {
-      "bytes": 7960661,
+      "bytes": 7959687,
       "files": [
         "data/KEYBINDINGS.md",
         "data/fonts/DotGothic16-Regular.ttf",
@@ -329,7 +321,6 @@
         "data/settings/yami-settings.json",
         "data/upstream/integration.json",
         "preview.webp",
-        "qml/Scene.qml",
         "qml/components/bar/yami/Main.qml",
         "qml/components/clipboard/yami-clipboard/Main.qml",
         "qml/components/dock/yami-dock/Main.qml",
@@ -350,44 +341,44 @@
       ]
     },
     "dock/yami-dock": {
-      "bytes": 9610,
+      "bytes": 9054,
       "files": [
         "qml/components/dock/yami-dock/Main.qml"
       ]
     },
     "launcher/yami-launcher": {
-      "bytes": 11296,
+      "bytes": 10740,
       "files": [
         "qml/components/launcher/yami-launcher/Main.qml",
         "qml/shared/LauncherBody.qml"
       ]
     },
     "notification/yami-notifications": {
-      "bytes": 10899,
+      "bytes": 10343,
       "files": [
         "qml/components/notification/yami-notifications/Main.qml"
       ]
     },
     "osd/yami-osd": {
-      "bytes": 10663,
+      "bytes": 10107,
       "files": [
         "qml/components/osd/yami-osd/Main.qml"
       ]
     },
     "powerMenu/yami-powermenu": {
-      "bytes": 11311,
+      "bytes": 10755,
       "files": [
         "qml/components/powerMenu/yami-powermenu/Main.qml"
       ]
     },
     "preset/yami-default": {
-      "bytes": 8412,
+      "bytes": 7856,
       "files": [
         "data/presets/yami-default.json"
       ]
     },
     "settings/yami-settings": {
-      "bytes": 8793,
+      "bytes": 8237,
       "files": [
         "data/settings/yami-settings.json"
       ]
@@ -395,8 +386,7 @@
   },
   "schema": 1,
   "shell": {
-    "barEntry": "qml/components/bar/yami/Main.qml",
-    "entry": "qml/Scene.qml",
+    "entry": "qml/components/bar/yami/Main.qml",
     "env": {},
     "fonts": [
       {
@@ -498,7 +488,7 @@
               "showClock": true
             }
           },
-          "description": "Yami bar, launcher, dock, clipboard, power menu, notifications and OSD.",
+          "description": "Yami-inspired bar, launcher, power menu, clipboard, notifications and OSD.",
           "file": "data/presets/yami-default.json",
           "id": "yami-default",
           "name": "Yami"

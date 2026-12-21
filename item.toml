@@ -1,16 +1,15 @@
-#:schema ../../schema/item.schema.json
+#:schema https://raw.githubusercontent.com/Ryoku-dev/ryostore/main/schema/item.schema.json
 
 id = "yami"
 name = "Yami"
 version = "0.1.0"
-summary = "Yami's whole-pixel dark bar, launcher and panels for Ryoku"
-description = """Yami (闇, darkness) is Trendorin's pixel-art Wayland shell, drawn in whole pixels: dark graphite, one accent colour, crisp pixel fonts. This port brings its bar to Ryoku: pixel separators, workspaces, the active window, tray, network, keyboard layout, CPU and memory gauges, battery, power profile, volume, brightness and a pixel clock. Its launcher, dock, clipboard, power menu, notification card and OSD are parts you can pick on their own. The bar keeps Yami's graphite palette; its panels follow the palette you picked, and compositor, audio, network and battery work goes through Ryoku's services."""
+summary = "Yami-inspired dark bar subshell for Ryoku"
+description = "A Yami-flavoured bar and basic launcher/power/clipboard/notification/OSD surfaces on Ryoku services. Port of Trendorin/yami (MIT). This is a bar subshell: the bar is its entry, running on each screen. Not full upstream Yami parity; a testable base for iterative porting."
 license = "MIT"
-authors = ["Trendorin"]
-porters = ["Coolguy0405"]
-tags = ["subshell", "bar", "launcher", "dock", "pixel", "dark"]
+authors = ["Trendorin (upstream Yami)", "Coolguy0405 (Ryoku port)"]
+tags = ["subshell", "bar", "launcher", "power-menu", "clipboard", "notifications", "osd", "dark"]
+origin = "upstream"
 upstream = "https://github.com/Trendorin/yami"
-repo = "https://github.com/Coolguy0405/ryoku-subshell-yami"
 ryoku = "2.0"
 accent = "#d46a6a"
 surface = "#1a1a1a"
@@ -21,12 +20,12 @@ screenshots = ["screenshots/1.webp", "screenshots/2.webp", "screenshots/3.webp",
 clipboard = "Reads and copies clipboard history entries when the Yami clipboard panel is opened."
 
 [shell]
-entry = "qml/Scene.qml"
-barEntry = "qml/components/bar/yami/Main.qml"
+entry = "qml/components/bar/yami/Main.qml"
 standaloneBar = true
 frameHost = "each"
 owns = ["notifications", "osd"]
 modules = []
+barScreenshots = []
 
 [[fonts]]
 family = "Tiny5"
@@ -54,7 +53,7 @@ file = "data/settings/yami-settings.json"
 [[provides.preset]]
 id = "yami-default"
 name = "Yami"
-description = "Yami bar, launcher, dock, clipboard, power menu, notifications and OSD."
+description = "Yami-inspired bar, launcher, power menu, clipboard, notifications and OSD."
 file = "data/presets/yami-default.json"
 
 [[provides.launcher]]
