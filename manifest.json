@@ -1,0 +1,560 @@
+{
+  "category": "subshells",
+  "destination": "ryoku/subshells/yami",
+  "files": [
+    {
+      "destination": "LICENSE",
+      "install": true,
+      "mode": "0644",
+      "sha256": "60c2e44397ddf149ba1d79ec24976ec95c45c0d93949b58b3212c1456acc4b89",
+      "size": 1134,
+      "source": "LICENSE"
+    },
+    {
+      "destination": "PROVENANCE.txt",
+      "install": true,
+      "mode": "0644",
+      "sha256": "9317d161066418bbbd2cb0f105cbd3c29f3f9c26d72a86f5a83a4f1df2a017bd",
+      "size": 2098,
+      "source": "PROVENANCE.txt"
+    },
+    {
+      "destination": "README.md",
+      "install": true,
+      "mode": "0644",
+      "sha256": "a76ab04801770d4c14cc1281bff630d4ab8390e9564b1e118132d54dc3b32bad",
+      "size": 1718,
+      "source": "README.md"
+    },
+    {
+      "destination": "data/KEYBINDINGS.md",
+      "install": true,
+      "mode": "0644",
+      "sha256": "a7d64f774afcb4a61512a69821d3bd84621b81e1abfb86dec91e80123e3a57c3",
+      "size": 1346,
+      "source": "data/KEYBINDINGS.md"
+    },
+    {
+      "destination": "data/fonts/DotGothic16-Regular.ttf",
+      "install": true,
+      "mode": "0644",
+      "sha256": "3ad9af88726d42b40f7f365f0dcac785af73cf20ea6f1d5b44e57cc21150b8f1",
+      "size": 2069236,
+      "source": "data/fonts/DotGothic16-Regular.ttf"
+    },
+    {
+      "destination": "data/fonts/OFL-dotgothic16.txt",
+      "install": true,
+      "mode": "0644",
+      "sha256": "daacb742f8f0ab4dbfb82865f34b0bf492f1ad832380e8d85522aa2d61820088",
+      "size": 4400,
+      "source": "data/fonts/OFL-dotgothic16.txt"
+    },
+    {
+      "destination": "data/fonts/OFL-terminess.txt",
+      "install": true,
+      "mode": "0644",
+      "sha256": "ac21b90a40c40d449d05e54a499b89460d9fa243f04949c4a20aabb606b48269",
+      "size": 4493,
+      "source": "data/fonts/OFL-terminess.txt"
+    },
+    {
+      "destination": "data/fonts/OFL-tiny5.txt",
+      "install": true,
+      "mode": "0644",
+      "sha256": "690fda321d0ebce403249c8d61dadddcee09dc8813424cc5a8f982efcff9a9a3",
+      "size": 4389,
+      "source": "data/fonts/OFL-tiny5.txt"
+    },
+    {
+      "destination": "data/fonts/TerminessNerdFontMono-Bold.ttf",
+      "install": true,
+      "mode": "0644",
+      "sha256": "cd6d9ae8d055e7edaa29abc6fa46a23f3a03b73184d48ae2c36acd7408e3a5ce",
+      "size": 2665872,
+      "source": "data/fonts/TerminessNerdFontMono-Bold.ttf"
+    },
+    {
+      "destination": "data/fonts/TerminessNerdFontMono-Regular.ttf",
+      "install": true,
+      "mode": "0644",
+      "sha256": "fe0885bbed456ff953b87ad414b0eefd77a6d5e6774528b8440880a64a127d2c",
+      "size": 2665032,
+      "source": "data/fonts/TerminessNerdFontMono-Regular.ttf"
+    },
+    {
+      "destination": "data/fonts/Tiny5.ttf",
+      "install": true,
+      "mode": "0644",
+      "sha256": "588626f2c1b164f55927c0d8123f4bc134651aad7d257da68fc19b0824b0d8fa",
+      "size": 433432,
+      "source": "data/fonts/Tiny5.ttf"
+    },
+    {
+      "destination": "data/keybindings.json",
+      "install": true,
+      "mode": "0644",
+      "sha256": "9a9ba5b112d59bdf124a76c320baf04aebe2be2548bf257b02342bf6e1d4ab09",
+      "size": 1351,
+      "source": "data/keybindings.json"
+    },
+    {
+      "destination": "data/presets/yami-default.json",
+      "install": true,
+      "mode": "0644",
+      "sha256": "8998e67fc33f4b35112f65b87bdd3cad747376fa3bfda61121bf3426dda98d13",
+      "size": 285,
+      "source": "data/presets/yami-default.json"
+    },
+    {
+      "destination": "data/settings/yami-settings.json",
+      "install": true,
+      "mode": "0644",
+      "sha256": "9cd779ced892ed3bb1d16c5a31e5ad4a446a26bb4187c7c5c3a5f80b4b800a24",
+      "size": 666,
+      "source": "data/settings/yami-settings.json"
+    },
+    {
+      "destination": "data/upstream/integration.json",
+      "install": true,
+      "mode": "0644",
+      "sha256": "002ce93aa2edd0eaf517e8192fea700791f80f7041be69a09bdf046348a7d291",
+      "size": 395,
+      "source": "data/upstream/integration.json"
+    },
+    {
+      "destination": "item.toml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "e7fa4e5405101dfb7260da7234d7ae4c622aac6d4206a6653930748c5d247c8c",
+      "size": 3177,
+      "source": "item.toml"
+    },
+    {
+      "destination": "preview.webp",
+      "install": true,
+      "mode": "0644",
+      "sha256": "ed49679f9b0530f014e9419457f38ba956ec4e40b61fe01a52f3a87a1b285e86",
+      "size": 7112,
+      "source": "preview.webp"
+    },
+    {
+      "destination": "qml/Scene.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "a77ad3f93ba91f6c4ca3eb102e67ade6716cac4e1e945ece66f75f2f644f7883",
+      "size": 418,
+      "source": "qml/Scene.qml"
+    },
+    {
+      "destination": "qml/components/bar/yami/Main.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "909f34b679732bd1cd4084a238359f6da06d681ffe4e450c20b8cb578fcbebd0",
+      "size": 44664,
+      "source": "qml/components/bar/yami/Main.qml"
+    },
+    {
+      "destination": "qml/components/clipboard/yami-clipboard/Main.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "aca6f51090196b7d7c4a1c5e0f5cb09f7253e1ddab574f9b25095ccc72331cc1",
+      "size": 4475,
+      "source": "qml/components/clipboard/yami-clipboard/Main.qml"
+    },
+    {
+      "destination": "qml/components/dock/yami-dock/Main.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "f9115ba69a1feb78b309d9f952301a01b245b30d8422231b4d26a7b34a1b820f",
+      "size": 1483,
+      "source": "qml/components/dock/yami-dock/Main.qml"
+    },
+    {
+      "destination": "qml/components/dock/yami-dock/component.toml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "ada34c1b3c63e6fadd653e425d0ce014cdc86d0e4f69cd9ced40391ee0856144",
+      "size": 132,
+      "source": "qml/components/dock/yami-dock/component.toml"
+    },
+    {
+      "destination": "qml/components/launcher/yami-launcher/Main.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "1cf06aba5e1d48270b199d17d7145818fa617884be454e4acb493c890acb707a",
+      "size": 1787,
+      "source": "qml/components/launcher/yami-launcher/Main.qml"
+    },
+    {
+      "destination": "qml/components/launcher/yami-launcher/Preview.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "76af69f12bfe8ceee14e459dc9c9b727be27bcf461d1424260d3b18d0685d8f4",
+      "size": 267,
+      "source": "qml/components/launcher/yami-launcher/Preview.qml"
+    },
+    {
+      "destination": "qml/components/launcher/yami-launcher/component.toml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "9ca817c7a725cc9186f4c6f1dd039ba05ef0f8e83181aa08eab3496920cdf17e",
+      "size": 198,
+      "source": "qml/components/launcher/yami-launcher/component.toml"
+    },
+    {
+      "destination": "qml/components/notification/yami-notifications/Main.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "8c77a9e892a1e41c5e4c0aeaacda7e75273742f432afaa5c82eabf0bb9014fe8",
+      "size": 2772,
+      "source": "qml/components/notification/yami-notifications/Main.qml"
+    },
+    {
+      "destination": "qml/components/notification/yami-notifications/component.toml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "ca66665ad3f6bcc69474478bc9edf6a6fec3807655d6a1e8f55d74f1d2519764",
+      "size": 138,
+      "source": "qml/components/notification/yami-notifications/component.toml"
+    },
+    {
+      "destination": "qml/components/osd/yami-osd/Main.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "564dd80697a89769fb9c1ad7f14e3656bfe907298886e5edbc79bb2e24b2068a",
+      "size": 2536,
+      "source": "qml/components/osd/yami-osd/Main.qml"
+    },
+    {
+      "destination": "qml/components/osd/yami-osd/component.toml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "14755f2e7de988c219512709a642b025317c5d48499016c2b6f49267175c8ec0",
+      "size": 141,
+      "source": "qml/components/osd/yami-osd/component.toml"
+    },
+    {
+      "destination": "qml/components/powerMenu/yami-powermenu/Main.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "62948760a17323415842d4907b1c3d40f4b8a738d74f72aa7f58a61bfc0876c7",
+      "size": 3184,
+      "source": "qml/components/powerMenu/yami-powermenu/Main.qml"
+    },
+    {
+      "destination": "qml/shared/LauncherBody.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "a281673a2f0202e2e39c1457c77051695975db7411de02db8e1b904706239ee5",
+      "size": 1382,
+      "source": "qml/shared/LauncherBody.qml"
+    },
+    {
+      "destination": "screenshots/1.webp",
+      "install": true,
+      "mode": "0644",
+      "sha256": "3a583c3458f1ed21d16b74dc1f626304f02990b38c1000325e9320139a80fe47",
+      "size": 7634,
+      "source": "screenshots/1.webp"
+    },
+    {
+      "destination": "screenshots/2.webp",
+      "install": true,
+      "mode": "0644",
+      "sha256": "2a28ace847378ae3db2516e22417cf53f2d4c72ccc84d78a40f9ab35af817448",
+      "size": 7850,
+      "source": "screenshots/2.webp"
+    },
+    {
+      "destination": "screenshots/3.webp",
+      "install": true,
+      "mode": "0644",
+      "sha256": "0b3e6f6ab63558b8c4ceebb65096ca981b15f9f49c0e93969b0e1a9137c65622",
+      "size": 7744,
+      "source": "screenshots/3.webp"
+    },
+    {
+      "destination": "screenshots/4.webp",
+      "install": true,
+      "mode": "0644",
+      "sha256": "18ce8b03abcab548187cda007b2f2e72729ad54d06d9ec4f0cfa53f87786a983",
+      "size": 7720,
+      "source": "screenshots/4.webp"
+    }
+  ],
+  "id": "yami",
+  "parts": {
+    "bar": {
+      "bytes": 7899645,
+      "files": [
+        "data/fonts/DotGothic16-Regular.ttf",
+        "data/fonts/OFL-dotgothic16.txt",
+        "data/fonts/OFL-terminess.txt",
+        "data/fonts/OFL-tiny5.txt",
+        "data/fonts/TerminessNerdFontMono-Bold.ttf",
+        "data/fonts/TerminessNerdFontMono-Regular.ttf",
+        "data/fonts/Tiny5.ttf",
+        "qml/components/bar/yami/Main.qml"
+      ]
+    },
+    "clipboard/yami-clipboard": {
+      "bytes": 12602,
+      "files": [
+        "qml/components/clipboard/yami-clipboard/Main.qml"
+      ]
+    },
+    "core": {
+      "bytes": 8127,
+      "files": [
+        "LICENSE",
+        "PROVENANCE.txt",
+        "README.md",
+        "item.toml"
+      ]
+    },
+    "desktop": {
+      "bytes": 7960661,
+      "files": [
+        "data/KEYBINDINGS.md",
+        "data/fonts/DotGothic16-Regular.ttf",
+        "data/fonts/OFL-dotgothic16.txt",
+        "data/fonts/OFL-terminess.txt",
+        "data/fonts/OFL-tiny5.txt",
+        "data/fonts/TerminessNerdFontMono-Bold.ttf",
+        "data/fonts/TerminessNerdFontMono-Regular.ttf",
+        "data/fonts/Tiny5.ttf",
+        "data/keybindings.json",
+        "data/presets/yami-default.json",
+        "data/settings/yami-settings.json",
+        "data/upstream/integration.json",
+        "preview.webp",
+        "qml/Scene.qml",
+        "qml/components/bar/yami/Main.qml",
+        "qml/components/clipboard/yami-clipboard/Main.qml",
+        "qml/components/dock/yami-dock/Main.qml",
+        "qml/components/dock/yami-dock/component.toml",
+        "qml/components/launcher/yami-launcher/Main.qml",
+        "qml/components/launcher/yami-launcher/Preview.qml",
+        "qml/components/launcher/yami-launcher/component.toml",
+        "qml/components/notification/yami-notifications/Main.qml",
+        "qml/components/notification/yami-notifications/component.toml",
+        "qml/components/osd/yami-osd/Main.qml",
+        "qml/components/osd/yami-osd/component.toml",
+        "qml/components/powerMenu/yami-powermenu/Main.qml",
+        "qml/shared/LauncherBody.qml",
+        "screenshots/1.webp",
+        "screenshots/2.webp",
+        "screenshots/3.webp",
+        "screenshots/4.webp"
+      ]
+    },
+    "dock/yami-dock": {
+      "bytes": 9610,
+      "files": [
+        "qml/components/dock/yami-dock/Main.qml"
+      ]
+    },
+    "launcher/yami-launcher": {
+      "bytes": 11296,
+      "files": [
+        "qml/components/launcher/yami-launcher/Main.qml",
+        "qml/shared/LauncherBody.qml"
+      ]
+    },
+    "notification/yami-notifications": {
+      "bytes": 10899,
+      "files": [
+        "qml/components/notification/yami-notifications/Main.qml"
+      ]
+    },
+    "osd/yami-osd": {
+      "bytes": 10663,
+      "files": [
+        "qml/components/osd/yami-osd/Main.qml"
+      ]
+    },
+    "powerMenu/yami-powermenu": {
+      "bytes": 11311,
+      "files": [
+        "qml/components/powerMenu/yami-powermenu/Main.qml"
+      ]
+    },
+    "preset/yami-default": {
+      "bytes": 8412,
+      "files": [
+        "data/presets/yami-default.json"
+      ]
+    },
+    "settings/yami-settings": {
+      "bytes": 8793,
+      "files": [
+        "data/settings/yami-settings.json"
+      ]
+    }
+  },
+  "schema": 1,
+  "shell": {
+    "barEntry": "qml/components/bar/yami/Main.qml",
+    "entry": "qml/Scene.qml",
+    "env": {},
+    "fonts": [
+      {
+        "family": "Tiny5",
+        "files": [
+          "data/fonts/Tiny5.ttf"
+        ],
+        "license": "OFL-1.1",
+        "licenseFile": "data/fonts/OFL-tiny5.txt"
+      },
+      {
+        "family": "DotGothic16",
+        "files": [
+          "data/fonts/DotGothic16-Regular.ttf"
+        ],
+        "license": "OFL-1.1",
+        "licenseFile": "data/fonts/OFL-dotgothic16.txt"
+      },
+      {
+        "family": "Terminess Nerd Font Mono",
+        "files": [
+          "data/fonts/TerminessNerdFontMono-Regular.ttf",
+          "data/fonts/TerminessNerdFontMono-Bold.ttf"
+        ],
+        "license": "OFL-1.1",
+        "licenseFile": "data/fonts/OFL-terminess.txt"
+      }
+    ],
+    "frameHost": "each",
+    "lifecycle": {},
+    "modules": [],
+    "owns": [
+      "notifications",
+      "osd"
+    ],
+    "ownsSetting": {},
+    "provides": {
+      "clipboard": [
+        {
+          "description": "Simple Yami-styled clipboard history.",
+          "entry": "qml/components/clipboard/yami-clipboard/Main.qml",
+          "id": "yami-clipboard",
+          "name": "Yami Clipboard"
+        }
+      ],
+      "dock": [
+        {
+          "entry": "qml/components/dock/yami-dock/Main.qml",
+          "id": "yami-dock",
+          "name": "Yami Dock",
+          "screenshots": []
+        }
+      ],
+      "launcher": [
+        {
+          "description": "Simple Yami-styled app launcher backed by Ryoku app launch.",
+          "entry": "qml/components/launcher/yami-launcher/Main.qml",
+          "id": "yami-launcher",
+          "name": "Yami Launcher"
+        }
+      ],
+      "notification": [
+        {
+          "description": "Minimal Yami-styled notification card.",
+          "entry": "qml/components/notification/yami-notifications/Main.qml",
+          "id": "yami-notifications",
+          "name": "Yami Notifications"
+        }
+      ],
+      "osd": [
+        {
+          "description": "Minimal Yami-styled volume/brightness OSD.",
+          "entry": "qml/components/osd/yami-osd/Main.qml",
+          "id": "yami-osd",
+          "name": "Yami OSD"
+        }
+      ],
+      "powerMenu": [
+        {
+          "description": "Yami-styled power menu using Ryoku session actions.",
+          "entry": "qml/components/powerMenu/yami-powermenu/Main.qml",
+          "id": "yami-powermenu",
+          "name": "Yami Power Menu"
+        }
+      ],
+      "preset": [
+        {
+          "data": {
+            "components": {
+              "bar": "yami",
+              "clipboard": "yami-clipboard",
+              "launcher": "yami-launcher",
+              "notification": "yami-notifications",
+              "osd": "yami-osd",
+              "powerMenu": "yami-powermenu"
+            },
+            "settings": {
+              "showActiveWindow": true,
+              "showClock": true
+            }
+          },
+          "description": "Yami bar, launcher, dock, clipboard, power menu, notifications and OSD.",
+          "file": "data/presets/yami-default.json",
+          "id": "yami-default",
+          "name": "Yami"
+        }
+      ],
+      "settings": [
+        {
+          "data": {
+            "pages": [
+              {
+                "icon": "dock_to_bottom",
+                "id": "bar",
+                "rows": [
+                  {
+                    "control": "toggle",
+                    "default": true,
+                    "id": "showActiveWindow",
+                    "key": "showActiveWindow",
+                    "label": "Show active window title",
+                    "section": "layout"
+                  },
+                  {
+                    "control": "toggle",
+                    "default": true,
+                    "id": "showClock",
+                    "key": "showClock",
+                    "label": "Show clock",
+                    "section": "layout"
+                  }
+                ],
+                "sections": [
+                  {
+                    "id": "layout",
+                    "title": "Layout"
+                  }
+                ],
+                "title": "Bar"
+              }
+            ],
+            "schema": 1,
+            "store": "item"
+          },
+          "file": "data/settings/yami-settings.json",
+          "id": "yami-settings",
+          "name": "Yami"
+        }
+      ]
+    },
+    "runtime": {},
+    "settings": {
+      "args": [],
+      "call": "",
+      "hubEditor": "",
+      "ipc": ""
+    },
+    "standaloneBar": true
+  },
+  "version": "0.1.0"
+}

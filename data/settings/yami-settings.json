@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "store": "item",
+  "pages": [
+    {
+      "id": "bar",
+      "title": "Bar",
+      "icon": "dock_to_bottom",
+      "sections": [
+        {"id": "layout", "title": "Layout"}
+      ],
+      "rows": [
+        {
+          "id": "showActiveWindow",
+          "section": "layout",
+          "label": "Show active window title",
+          "control": "toggle",
+          "key": "showActiveWindow",
+          "default": true
+        },
+        {
+          "id": "showClock",
+          "section": "layout",
+          "label": "Show clock",
+          "control": "toggle",
+          "key": "showClock",
+          "default": true
+        }
+      ]
+    }
+  ]
+}

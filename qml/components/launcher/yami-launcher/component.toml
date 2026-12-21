@@ -1,0 +1,4 @@
+#:schema https://raw.githubusercontent.com/Ryoku-dev/ryostore/main/schema/component.schema.json
+name = "Yami Launcher"
+preview = "qml/components/launcher/yami-launcher/Preview.qml"
+screenshots = []

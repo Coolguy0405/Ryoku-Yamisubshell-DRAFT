@@ -1,0 +1,14 @@
+{
+  "components": {
+    "bar": "yami",
+    "launcher": "yami-launcher",
+    "clipboard": "yami-clipboard",
+    "powerMenu": "yami-powermenu",
+    "notification": "yami-notifications",
+    "osd": "yami-osd"
+  },
+  "settings": {
+    "showActiveWindow": true,
+    "showClock": true
+  }
+}

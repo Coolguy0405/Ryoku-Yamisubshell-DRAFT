@@ -1,0 +1,3 @@
+#:schema ../../../../../../schema/component.schema.json
+name = "Yami OSD"
+description = "Minimal Yami-styled OSD for volume and brightness."

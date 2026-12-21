@@ -1,0 +1,44 @@
+Yami for Ryoku — provenance
+===========================
+
+Upstream project : https://github.com/Trendorin/yami
+Upstream commit  : d220812b6b41fd0aa8992471e1d9688f611e368c (main, 2026-12-13)
+Upstream licence : MIT, kept unchanged in LICENSE
+Port             : a QML re-implementation of Yami's bar and panels on Ryoku's
+                   shell platform (shell.services, shell.barkit, Ryoku.Ui).
+                   No upstream Rust code is included; upstream remains the
+                   source of the design and of the bundled fonts.
+
+Fonts (data/fonts/, byte-identical to upstream fonts/ at the pinned commit):
+
+  Tiny5.ttf
+    family       Tiny5
+    licence      OFL-1.1 (data/fonts/OFL-tiny5.txt)
+    sha256       588626f2c1b164f55927c0d8123f4bc134651aad7d257da68fc19b0824b0d8fa
+    source       upstream fonts/Tiny5.ttf at d220812b
+
+  DotGothic16-Regular.ttf
+    family       DotGothic16
+    licence      OFL-1.1 (data/fonts/OFL-dotgothic16.txt)
+    sha256       3ad9af88726d42b40f7f365f0dcac785af73cf20ea6f1d5b44e57cc21150b8f1
+    source       upstream fonts/DotGothic16-Regular.ttf at d220812b
+
+  TerminessNerdFontMono-Regular.ttf
+    family       Terminess Nerd Font Mono
+    licence      OFL-1.1 (data/fonts/OFL-terminess.txt)
+    sha256       fe0885bbed456ff953b87ad414b0eefd77a6d5e6774528b8440880a64a127d2c
+    source       upstream fonts/TerminessNerdFontMono-Regular.ttf at d220812b
+
+  TerminessNerdFontMono-Bold.ttf
+    family       Terminess Nerd Font Mono
+    licence      OFL-1.1 (data/fonts/OFL-terminess.txt)
+    sha256       cd6d9ae8d055e7edaa29abc6fa46a23f3a03b73184d48ae2c36acd7408e3a5ce
+    source       upstream fonts/TerminessNerdFontMono-Bold.ttf at d220812b
+
+Screenshots (preview.webp, screenshots/1-4.webp) were taken on the porting
+machine while the port was worn; they show this port, not upstream.
+
+Updating from upstream: bump the pinned revision in
+data/upstream/integration.json, refresh data/fonts/ from upstream fonts/,
+re-check the module mapping in README, raise version in item.toml, and run
+python3 tools/build.py subshells/yami in the catalogue checkout.

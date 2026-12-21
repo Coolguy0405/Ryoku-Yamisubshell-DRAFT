@@ -1,0 +1,22 @@
+{
+  "schema": 2,
+  "enabled": true,
+  "reason": "",
+  "origin": "upstream",
+  "upstreams": [
+    {
+      "repo": "Trendorin/yami",
+      "branch": "main",
+      "revision": "d220812b6b41fd0aa8992471e1d9688f611e368c"
+    }
+  ],
+  "rules": [],
+  "exceptions": {},
+  "excluded": {},
+  "adapters": [],
+  "identityExclusions": {},
+  "bindingSources": [],
+  "budget": {
+    "maxPatchedLines": 0
+  }
+}

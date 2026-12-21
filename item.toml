@@ -1,0 +1,88 @@
+#:schema ../../schema/item.schema.json
+
+id = "yami"
+name = "Yami"
+version = "0.1.0"
+summary = "Yami's whole-pixel dark bar, launcher and panels for Ryoku"
+description = """Yami (闇, darkness) is Trendorin's pixel-art Wayland shell, drawn in whole pixels: dark graphite, one accent colour, crisp pixel fonts. This port brings its bar to Ryoku: pixel separators, workspaces, the active window, tray, network, keyboard layout, CPU and memory gauges, battery, power profile, volume, brightness and a pixel clock. Its launcher, dock, clipboard, power menu, notification card and OSD are parts you can pick on their own. The bar keeps Yami's graphite palette; its panels follow the palette you picked, and compositor, audio, network and battery work goes through Ryoku's services."""
+license = "MIT"
+authors = ["Trendorin"]
+porters = ["Coolguy0405"]
+tags = ["subshell", "bar", "launcher", "dock", "pixel", "dark"]
+upstream = "https://github.com/Trendorin/yami"
+repo = "https://github.com/Coolguy0405/ryoku-subshell-yami"
+ryoku = "2.0"
+accent = "#d46a6a"
+surface = "#1a1a1a"
+preview = "preview.webp"
+screenshots = ["screenshots/1.webp", "screenshots/2.webp", "screenshots/3.webp", "screenshots/4.webp"]
+
+[access]
+clipboard = "Reads and copies clipboard history entries when the Yami clipboard panel is opened."
+
+[shell]
+entry = "qml/Scene.qml"
+barEntry = "qml/components/bar/yami/Main.qml"
+standaloneBar = true
+frameHost = "each"
+owns = ["notifications", "osd"]
+modules = []
+
+[[fonts]]
+family = "Tiny5"
+files = ["data/fonts/Tiny5.ttf"]
+license = "OFL-1.1"
+licenseFile = "data/fonts/OFL-tiny5.txt"
+
+[[fonts]]
+family = "DotGothic16"
+files = ["data/fonts/DotGothic16-Regular.ttf"]
+license = "OFL-1.1"
+licenseFile = "data/fonts/OFL-dotgothic16.txt"
+
+[[fonts]]
+family = "Terminess Nerd Font Mono"
+files = ["data/fonts/TerminessNerdFontMono-Regular.ttf", "data/fonts/TerminessNerdFontMono-Bold.ttf"]
+license = "OFL-1.1"
+licenseFile = "data/fonts/OFL-terminess.txt"
+
+[[provides.settings]]
+id = "yami-settings"
+name = "Yami"
+file = "data/settings/yami-settings.json"
+
+[[provides.preset]]
+id = "yami-default"
+name = "Yami"
+description = "Yami bar, launcher, dock, clipboard, power menu, notifications and OSD."
+file = "data/presets/yami-default.json"
+
+[[provides.launcher]]
+id = "yami-launcher"
+name = "Yami Launcher"
+description = "Simple Yami-styled app launcher backed by Ryoku app launch."
+entry = "qml/components/launcher/yami-launcher/Main.qml"
+
+[[provides.clipboard]]
+id = "yami-clipboard"
+name = "Yami Clipboard"
+description = "Simple Yami-styled clipboard history."
+entry = "qml/components/clipboard/yami-clipboard/Main.qml"
+
+[[provides.powerMenu]]
+id = "yami-powermenu"
+name = "Yami Power Menu"
+description = "Yami-styled power menu using Ryoku session actions."
+entry = "qml/components/powerMenu/yami-powermenu/Main.qml"
+
+[[provides.notification]]
+id = "yami-notifications"
+name = "Yami Notifications"
+description = "Minimal Yami-styled notification card."
+entry = "qml/components/notification/yami-notifications/Main.qml"
+
+[[provides.osd]]
+id = "yami-osd"
+name = "Yami OSD"
+description = "Minimal Yami-styled volume/brightness OSD."
+entry = "qml/components/osd/yami-osd/Main.qml"
