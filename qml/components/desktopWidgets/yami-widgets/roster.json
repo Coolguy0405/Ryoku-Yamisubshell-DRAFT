@@ -1,0 +1,5 @@
+[
+  {"id": "yamiClock", "prefix": "yamiClock", "label": "Yami Clock", "icon": "schedule", "gloss": "clock", "kind": "face", "sizes": ["small", "medium", "large"]},
+  {"id": "yamiGraph", "prefix": "yamiGraph", "label": "Yami Graph", "icon": "show_chart", "gloss": "graph", "kind": "face", "sizes": ["small", "medium", "large"]},
+  {"id": "yamiWeather", "prefix": "yamiWeather", "label": "Yami Weather", "icon": "partly_cloudy_day", "gloss": "weather", "kind": "face", "sizes": ["small", "medium", "large"]}
+]

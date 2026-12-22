@@ -1,0 +1,4 @@
+#:schema https://raw.githubusercontent.com/Ryoku-dev/ryostore/main/schema/component.schema.json
+name = "Yami Lock Screen"
+description = "Yami-styled lock face inside Ryoku's lock: wallpaper under a veil, clock, date, kanji, password field."
+screenshots = []

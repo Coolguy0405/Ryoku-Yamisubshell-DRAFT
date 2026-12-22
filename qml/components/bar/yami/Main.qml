@@ -9,25 +9,6 @@ import shell.services as R
 Scope {
     id: root
 
-    // Item settings, written by Ryoku Settings > Desktop > Subshell settings
-    // into ~/.config/ryoku/subshells/yami/settings.json.
-    FileView {
-        id: settingsFile
-        blockLoading: true
-        path: (Quickshell.env("XDG_CONFIG_HOME") || Quickshell.env("HOME") + "/.config")
-              + "/ryoku/subshells/yami/settings.json"
-        watchChanges: true
-        printErrors: false
-        onFileChanged: reload()
-        adapter: JsonAdapter {
-            id: yamiSettings
-            property bool showActiveWindow: true
-            property bool showClock: true
-        }
-    }
-    readonly property bool showActiveWindow: yamiSettings.showActiveWindow
-    readonly property bool showClock: yamiSettings.showClock
-
     // Yami defaults (config.rs)
     property var leftMods: ["launcher","sep","workspaces","sep","mode"]
     readonly property var centerMods: root.showActiveWindow ? ["tasks"] : []
@@ -35,7 +16,7 @@ Scope {
     readonly property var rightMods: baseRightMods.filter(function (m) {
         return root.showClock || m !== "clock";
     })
-    property bool floatBar: false
+    readonly property bool floatBar: yamiSettings.floatBar
     property int barWidthPc: 100
     property int barMargin: 0
     property int barPadL: 6
@@ -72,6 +53,31 @@ Scope {
 
     readonly property string pxFont: tiny5.status === FontLoader.Ready ? tiny5.name : "monospace"
     readonly property string jpName: jpFont.status === FontLoader.Ready ? jpFont.name : pxFont
+
+    // Item settings, written by Ryoku Settings > Desktop > Subshell settings
+    // into ~/.config/ryoku/subshells/yami/settings.json.
+    FileView {
+        id: settingsFile
+        blockLoading: true
+        path: (Quickshell.env("XDG_CONFIG_HOME") || Quickshell.env("HOME") + "/.config")
+              + "/ryoku/subshells/yami/settings.json"
+        watchChanges: true
+        printErrors: false
+        onFileChanged: reload()
+        adapter: JsonAdapter {
+            id: yamiSettings
+            property bool showActiveWindow: true
+            property bool showClock: true
+            property bool floatBar: false
+            property bool clockDate: true
+            property bool clockSeconds: false
+        }
+    }
+    readonly property bool showActiveWindow: yamiSettings.showActiveWindow
+    readonly property bool showClock: yamiSettings.showClock
+    readonly property bool floatBar: yamiSettings.floatBar
+    readonly property bool clockDate: yamiSettings.clockDate
+    readonly property bool clockSeconds: yamiSettings.clockSeconds
 
     function sepColor() {
         if (sepColorMode === "accent") return red;
@@ -743,7 +749,7 @@ Scope {
                             Rectangle { anchors.fill: parent; color: maC.containsMouse ? root.surfaceHi : "transparent"; border.width: maC.containsMouse ? 1 : 0; border.color: root.border }
                             Icon7 { anchors.centerIn: parent; name: "sliders"; c: maC.containsMouse ? root.text : root.textDim }
                             MouseArea { id: maC; anchors.fill: parent; hoverEnabled: true; cursorShape: Qt.PointingHandCursor
-                                onClicked: if (R.ShellState && R.ShellState.requestSurface) R.ShellState.requestSurface("sidebar-left", win.modelData.name, null)
+                                onClicked: if (R.ShellState && R.ShellState.requestSurface) R.ShellState.requestSurface("yamiPowerMenu", win.modelData.name, null)
                             }
                         }
                     }

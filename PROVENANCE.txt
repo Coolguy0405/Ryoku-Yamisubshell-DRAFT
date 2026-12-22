@@ -4,10 +4,17 @@ Yami for Ryoku — provenance
 Upstream project : https://github.com/Trendorin/yami
 Upstream commit  : d220812b6b41fd0aa8992471e1d9688f611e368c (main, 2026-12-13)
 Upstream licence : MIT, kept unchanged in LICENSE
-Port             : a QML re-implementation of Yami's bar and panels on Ryoku's
-                   shell platform (shell.services, shell.barkit, Ryoku.Ui).
-                   No upstream Rust code is included; upstream remains the
-                   source of the design and of the bundled fonts.
+Port             : a QML re-implementation of Yami's bar, lock face, launcher,
+                   dock, clipboard, power menu, notifications, OSD and desktop
+                   widgets on Ryoku's shell platform (shell.services,
+                   shell.barkit, Ryoku.Ui). No upstream Rust code is included;
+                   upstream remains the source of the design and of the fonts.
+
+Not ported (upstream scope beyond this port):
+  - lock screen sounds and wallpaper backgrounds on the lock face
+  - the settings app's theme / colour tabs (bar settings live in Ryoku Settings
+    > Desktop > Subshell settings via data/settings/yami-settings.json)
+  - upstream's Rust-only modules (file manager, image viewer, player, login screen)
 
 Fonts (data/fonts/, byte-identical to upstream fonts/ at the pinned commit):
 

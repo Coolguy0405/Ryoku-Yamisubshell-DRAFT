@@ -25,6 +25,30 @@
           "control": "toggle",
           "key": "showClock",
           "default": true
+        },
+        {
+          "id": "floatBar",
+          "section": "layout",
+          "label": "Floating bar",
+          "control": "toggle",
+          "key": "floatBar",
+          "default": false
+        },
+        {
+          "id": "clockDate",
+          "section": "layout",
+          "label": "Show date on clock",
+          "control": "toggle",
+          "key": "clockDate",
+          "default": true
+        },
+        {
+          "id": "clockSeconds",
+          "section": "layout",
+          "label": "Show seconds on clock",
+          "control": "toggle",
+          "key": "clockSeconds",
+          "default": false
         }
       ]
     }

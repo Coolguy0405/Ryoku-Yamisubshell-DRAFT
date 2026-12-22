@@ -14,25 +14,17 @@
       "destination": "PROVENANCE.txt",
       "install": true,
       "mode": "0644",
-      "sha256": "9317d161066418bbbd2cb0f105cbd3c29f3f9c26d72a86f5a83a4f1df2a017bd",
-      "size": 2098,
+      "sha256": "082326181ed48494f140c9d696e78c04bcbfcf144b6b6523616fe82da2adc52c",
+      "size": 2537,
       "source": "PROVENANCE.txt"
     },
     {
       "destination": "README.md",
       "install": true,
       "mode": "0644",
-      "sha256": "be3e21cf0cf3fe2d2142dabe854239af417ac7fb38a199305d8591b1c2889fdc",
-      "size": 1456,
+      "sha256": "07b8bf980fbe6bc2beb0285f74fa149de1df14f4af118f7bfcd365541d661f89",
+      "size": 1445,
       "source": "README.md"
-    },
-    {
-      "destination": "data/KEYBINDINGS.md",
-      "install": true,
-      "mode": "0644",
-      "sha256": "a7d64f774afcb4a61512a69821d3bd84621b81e1abfb86dec91e80123e3a57c3",
-      "size": 1346,
-      "source": "data/KEYBINDINGS.md"
     },
     {
       "destination": "data/fonts/DotGothic16-Regular.ttf",
@@ -41,30 +33,6 @@
       "sha256": "3ad9af88726d42b40f7f365f0dcac785af73cf20ea6f1d5b44e57cc21150b8f1",
       "size": 2069236,
       "source": "data/fonts/DotGothic16-Regular.ttf"
-    },
-    {
-      "destination": "data/fonts/OFL-dotgothic16.txt",
-      "install": true,
-      "mode": "0644",
-      "sha256": "daacb742f8f0ab4dbfb82865f34b0bf492f1ad832380e8d85522aa2d61820088",
-      "size": 4400,
-      "source": "data/fonts/OFL-dotgothic16.txt"
-    },
-    {
-      "destination": "data/fonts/OFL-terminess.txt",
-      "install": true,
-      "mode": "0644",
-      "sha256": "ac21b90a40c40d449d05e54a499b89460d9fa243f04949c4a20aabb606b48269",
-      "size": 4493,
-      "source": "data/fonts/OFL-terminess.txt"
-    },
-    {
-      "destination": "data/fonts/OFL-tiny5.txt",
-      "install": true,
-      "mode": "0644",
-      "sha256": "690fda321d0ebce403249c8d61dadddcee09dc8813424cc5a8f982efcff9a9a3",
-      "size": 4389,
-      "source": "data/fonts/OFL-tiny5.txt"
     },
     {
       "destination": "data/fonts/TerminessNerdFontMono-Bold.ttf",
@@ -91,43 +59,27 @@
       "source": "data/fonts/Tiny5.ttf"
     },
     {
-      "destination": "data/keybindings.json",
-      "install": true,
-      "mode": "0644",
-      "sha256": "9a9ba5b112d59bdf124a76c320baf04aebe2be2548bf257b02342bf6e1d4ab09",
-      "size": 1351,
-      "source": "data/keybindings.json"
-    },
-    {
       "destination": "data/presets/yami-default.json",
       "install": true,
       "mode": "0644",
-      "sha256": "8998e67fc33f4b35112f65b87bdd3cad747376fa3bfda61121bf3426dda98d13",
-      "size": 285,
+      "sha256": "7f93cbb1e17d7af52bb00cc90901df915df27a56596c5b658a8bebc22d815e05",
+      "size": 420,
       "source": "data/presets/yami-default.json"
     },
     {
       "destination": "data/settings/yami-settings.json",
       "install": true,
       "mode": "0644",
-      "sha256": "9cd779ced892ed3bb1d16c5a31e5ad4a446a26bb4187c7c5c3a5f80b4b800a24",
-      "size": 666,
+      "sha256": "0f20cd3146535c26d2eaa383eedbf90d62c0f4ce216f662847944bc8d17bd4fd",
+      "size": 1296,
       "source": "data/settings/yami-settings.json"
-    },
-    {
-      "destination": "data/upstream/integration.json",
-      "install": true,
-      "mode": "0644",
-      "sha256": "002ce93aa2edd0eaf517e8192fea700791f80f7041be69a09bdf046348a7d291",
-      "size": 395,
-      "source": "data/upstream/integration.json"
     },
     {
       "destination": "item.toml",
       "install": true,
       "mode": "0644",
-      "sha256": "da6a2deffdaf5238003731f8918de9ac4abe83f12d5ac1342428bbe9d40b0dd5",
-      "size": 2883,
+      "sha256": "5364085d6a5671520c4b81b0305efdf7be29d4b15310b3ca551afd20127b5623",
+      "size": 3205,
       "source": "item.toml"
     },
     {
@@ -142,8 +94,8 @@
       "destination": "qml/components/bar/yami/Main.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "909f34b679732bd1cd4084a238359f6da06d681ffe4e450c20b8cb578fcbebd0",
-      "size": 44664,
+      "sha256": "436fadd3c6c9dd7c5a145472867220339810443016746c6fc338dd0a3155768f",
+      "size": 45007,
       "source": "qml/components/bar/yami/Main.qml"
     },
     {
@@ -153,6 +105,22 @@
       "sha256": "aca6f51090196b7d7c4a1c5e0f5cb09f7253e1ddab574f9b25095ccc72331cc1",
       "size": 4475,
       "source": "qml/components/clipboard/yami-clipboard/Main.qml"
+    },
+    {
+      "destination": "qml/components/desktopWidgets/yami-widgets/Widget.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "22ee6b4a693e133b9b3d70a1faa2d03b0fb0f60586eb5a969406d8a23f8712fb",
+      "size": 7046,
+      "source": "qml/components/desktopWidgets/yami-widgets/Widget.qml"
+    },
+    {
+      "destination": "qml/components/desktopWidgets/yami-widgets/roster.json",
+      "install": true,
+      "mode": "0644",
+      "sha256": "7161f124797a92d4e603eefede13bf5394b80c7ccfb4713111c905cdb8521232",
+      "size": 508,
+      "source": "qml/components/desktopWidgets/yami-widgets/roster.json"
     },
     {
       "destination": "qml/components/dock/yami-dock/Main.qml",
@@ -174,8 +142,8 @@
       "destination": "qml/components/launcher/yami-launcher/Main.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "1cf06aba5e1d48270b199d17d7145818fa617884be454e4acb493c890acb707a",
-      "size": 1787,
+      "sha256": "25c9ffa3e7dff47a49c0891efd00c393e2d143913909d6d6673d65960e2cb187",
+      "size": 6370,
       "source": "qml/components/launcher/yami-launcher/Main.qml"
     },
     {
@@ -193,6 +161,22 @@
       "sha256": "9ca817c7a725cc9186f4c6f1dd039ba05ef0f8e83181aa08eab3496920cdf17e",
       "size": 198,
       "source": "qml/components/launcher/yami-launcher/component.toml"
+    },
+    {
+      "destination": "qml/components/lockscreen/yami-lockscreen/Main.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "b77023d704870017deee9cb3ee2cb40da299e1e061078428235a8b3b6afc62d6",
+      "size": 9369,
+      "source": "qml/components/lockscreen/yami-lockscreen/Main.qml"
+    },
+    {
+      "destination": "qml/components/lockscreen/yami-lockscreen/component.toml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "8bf3a37411937d2f48ac7e91a8d33af3d25109c5ee82b4c318cb84baa36c2e5a",
+      "size": 258,
+      "source": "qml/components/lockscreen/yami-lockscreen/component.toml"
     },
     {
       "destination": "qml/components/notification/yami-notifications/Main.qml",
@@ -278,26 +262,22 @@
   "id": "yami",
   "parts": {
     "bar": {
-      "bytes": 7899089,
+      "bytes": 5221028,
       "files": [
         "data/fonts/DotGothic16-Regular.ttf",
-        "data/fonts/OFL-dotgothic16.txt",
-        "data/fonts/OFL-terminess.txt",
-        "data/fonts/OFL-tiny5.txt",
-        "data/fonts/TerminessNerdFontMono-Bold.ttf",
         "data/fonts/TerminessNerdFontMono-Regular.ttf",
         "data/fonts/Tiny5.ttf",
         "qml/components/bar/yami/Main.qml"
       ]
     },
     "clipboard/yami-clipboard": {
-      "bytes": 12046,
+      "bytes": 12796,
       "files": [
         "qml/components/clipboard/yami-clipboard/Main.qml"
       ]
     },
     "core": {
-      "bytes": 7571,
+      "bytes": 8321,
       "files": [
         "LICENSE",
         "PROVENANCE.txt",
@@ -306,28 +286,26 @@
       ]
     },
     "desktop": {
-      "bytes": 7959687,
+      "bytes": 7966935,
       "files": [
-        "data/KEYBINDINGS.md",
         "data/fonts/DotGothic16-Regular.ttf",
-        "data/fonts/OFL-dotgothic16.txt",
-        "data/fonts/OFL-terminess.txt",
-        "data/fonts/OFL-tiny5.txt",
         "data/fonts/TerminessNerdFontMono-Bold.ttf",
         "data/fonts/TerminessNerdFontMono-Regular.ttf",
         "data/fonts/Tiny5.ttf",
-        "data/keybindings.json",
         "data/presets/yami-default.json",
         "data/settings/yami-settings.json",
-        "data/upstream/integration.json",
         "preview.webp",
         "qml/components/bar/yami/Main.qml",
         "qml/components/clipboard/yami-clipboard/Main.qml",
+        "qml/components/desktopWidgets/yami-widgets/Widget.qml",
+        "qml/components/desktopWidgets/yami-widgets/roster.json",
         "qml/components/dock/yami-dock/Main.qml",
         "qml/components/dock/yami-dock/component.toml",
         "qml/components/launcher/yami-launcher/Main.qml",
         "qml/components/launcher/yami-launcher/Preview.qml",
         "qml/components/launcher/yami-launcher/component.toml",
+        "qml/components/lockscreen/yami-lockscreen/Main.qml",
+        "qml/components/lockscreen/yami-lockscreen/component.toml",
         "qml/components/notification/yami-notifications/Main.qml",
         "qml/components/notification/yami-notifications/component.toml",
         "qml/components/osd/yami-osd/Main.qml",
@@ -340,45 +318,62 @@
         "screenshots/4.webp"
       ]
     },
+    "desktopWidgets/yami-widgets": {
+      "bytes": 3114339,
+      "files": [
+        "data/fonts/TerminessNerdFontMono-Regular.ttf",
+        "data/fonts/Tiny5.ttf",
+        "qml/components/desktopWidgets/yami-widgets/Widget.qml",
+        "qml/components/desktopWidgets/yami-widgets/roster.json"
+      ]
+    },
     "dock/yami-dock": {
-      "bytes": 9054,
+      "bytes": 9804,
       "files": [
         "qml/components/dock/yami-dock/Main.qml"
       ]
     },
     "launcher/yami-launcher": {
-      "bytes": 10740,
+      "bytes": 14691,
       "files": [
-        "qml/components/launcher/yami-launcher/Main.qml",
-        "qml/shared/LauncherBody.qml"
+        "qml/components/launcher/yami-launcher/Main.qml"
+      ]
+    },
+    "lockscreen/yami-lockscreen": {
+      "bytes": 5185390,
+      "files": [
+        "data/fonts/DotGothic16-Regular.ttf",
+        "data/fonts/TerminessNerdFontMono-Regular.ttf",
+        "data/fonts/Tiny5.ttf",
+        "qml/components/lockscreen/yami-lockscreen/Main.qml"
       ]
     },
     "notification/yami-notifications": {
-      "bytes": 10343,
+      "bytes": 11093,
       "files": [
         "qml/components/notification/yami-notifications/Main.qml"
       ]
     },
     "osd/yami-osd": {
-      "bytes": 10107,
+      "bytes": 10857,
       "files": [
         "qml/components/osd/yami-osd/Main.qml"
       ]
     },
     "powerMenu/yami-powermenu": {
-      "bytes": 10755,
+      "bytes": 11505,
       "files": [
         "qml/components/powerMenu/yami-powermenu/Main.qml"
       ]
     },
     "preset/yami-default": {
-      "bytes": 7856,
+      "bytes": 8741,
       "files": [
         "data/presets/yami-default.json"
       ]
     },
     "settings/yami-settings": {
-      "bytes": 8237,
+      "bytes": 9617,
       "files": [
         "data/settings/yami-settings.json"
       ]
@@ -388,33 +383,6 @@
   "shell": {
     "entry": "qml/components/bar/yami/Main.qml",
     "env": {},
-    "fonts": [
-      {
-        "family": "Tiny5",
-        "files": [
-          "data/fonts/Tiny5.ttf"
-        ],
-        "license": "OFL-1.1",
-        "licenseFile": "data/fonts/OFL-tiny5.txt"
-      },
-      {
-        "family": "DotGothic16",
-        "files": [
-          "data/fonts/DotGothic16-Regular.ttf"
-        ],
-        "license": "OFL-1.1",
-        "licenseFile": "data/fonts/OFL-dotgothic16.txt"
-      },
-      {
-        "family": "Terminess Nerd Font Mono",
-        "files": [
-          "data/fonts/TerminessNerdFontMono-Regular.ttf",
-          "data/fonts/TerminessNerdFontMono-Bold.ttf"
-        ],
-        "license": "OFL-1.1",
-        "licenseFile": "data/fonts/OFL-terminess.txt"
-      }
-    ],
     "frameHost": "each",
     "lifecycle": {},
     "modules": [],
@@ -432,6 +400,56 @@
           "name": "Yami Clipboard"
         }
       ],
+      "desktopWidgets": [
+        {
+          "description": "Yami-styled desktop widgets: clock, system graph, weather.",
+          "id": "yami-widgets",
+          "name": "Yami Widgets",
+          "roster": "qml/components/desktopWidgets/yami-widgets/roster.json",
+          "rosterRecords": [
+            {
+              "gloss": "clock",
+              "icon": "schedule",
+              "id": "yamiClock",
+              "kind": "face",
+              "label": "Yami Clock",
+              "prefix": "yamiClock",
+              "sizes": [
+                "small",
+                "medium",
+                "large"
+              ]
+            },
+            {
+              "gloss": "graph",
+              "icon": "show_chart",
+              "id": "yamiGraph",
+              "kind": "face",
+              "label": "Yami Graph",
+              "prefix": "yamiGraph",
+              "sizes": [
+                "small",
+                "medium",
+                "large"
+              ]
+            },
+            {
+              "gloss": "weather",
+              "icon": "partly_cloudy_day",
+              "id": "yamiWeather",
+              "kind": "face",
+              "label": "Yami Weather",
+              "prefix": "yamiWeather",
+              "sizes": [
+                "small",
+                "medium",
+                "large"
+              ]
+            }
+          ],
+          "widget": "qml/components/desktopWidgets/yami-widgets/Widget.qml"
+        }
+      ],
       "dock": [
         {
           "entry": "qml/components/dock/yami-dock/Main.qml",
@@ -446,6 +464,14 @@
           "entry": "qml/components/launcher/yami-launcher/Main.qml",
           "id": "yami-launcher",
           "name": "Yami Launcher"
+        }
+      ],
+      "lockscreen": [
+        {
+          "description": "Yami's lock face inside Ryoku's lock: 闇 kanji, clock, date, password field.",
+          "entry": "qml/components/lockscreen/yami-lockscreen/Main.qml",
+          "id": "yami-lockscreen",
+          "name": "Yami Lock Screen"
         }
       ],
       "notification": [
@@ -478,12 +504,17 @@
             "components": {
               "bar": "yami",
               "clipboard": "yami-clipboard",
+              "dock": "yami-dock",
               "launcher": "yami-launcher",
+              "lockscreen": "yami-lockscreen",
               "notification": "yami-notifications",
               "osd": "yami-osd",
               "powerMenu": "yami-powermenu"
             },
             "settings": {
+              "clockDate": true,
+              "clockSeconds": false,
+              "floatBar": false,
               "showActiveWindow": true,
               "showClock": true
             }
@@ -516,6 +547,30 @@
                     "id": "showClock",
                     "key": "showClock",
                     "label": "Show clock",
+                    "section": "layout"
+                  },
+                  {
+                    "control": "toggle",
+                    "default": false,
+                    "id": "floatBar",
+                    "key": "floatBar",
+                    "label": "Floating bar",
+                    "section": "layout"
+                  },
+                  {
+                    "control": "toggle",
+                    "default": true,
+                    "id": "clockDate",
+                    "key": "clockDate",
+                    "label": "Show date on clock",
+                    "section": "layout"
+                  },
+                  {
+                    "control": "toggle",
+                    "default": false,
+                    "id": "clockSeconds",
+                    "key": "clockSeconds",
+                    "label": "Show seconds on clock",
                     "section": "layout"
                   }
                 ],

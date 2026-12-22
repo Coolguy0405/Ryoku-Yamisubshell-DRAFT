@@ -4,10 +4,10 @@ id = "yami"
 name = "Yami"
 version = "0.1.0"
 summary = "Yami-inspired dark bar subshell for Ryoku"
-description = "A Yami-flavoured bar and basic launcher/power/clipboard/notification/OSD surfaces on Ryoku services. Port of Trendorin/yami (MIT). This is a bar subshell: the bar is its entry, running on each screen. Not full upstream Yami parity; a testable base for iterative porting."
+description = "Yami (闇, darkness) ported to Ryoku: the whole-pixel dark bar (workspaces, active window, tray, network, keyboard layout, CPU, RAM, battery, power profile, volume, brightness, pixel clock), its launcher, dock, clipboard, power menu, notification card and OSD surfaces, its lock face with the 闇 kanji, clock and password field, and bar settings you flip in Ryoku Settings. Desktop widgets sit on Ryoku's desktop; the bar is the subshell entry and runs on each screen. Upstream Trendorin/yami stays MIT; this port is MIT by Coolguy0405."
 license = "MIT"
 authors = ["Trendorin (upstream Yami)", "Coolguy0405 (Ryoku port)"]
-tags = ["subshell", "bar", "launcher", "power-menu", "clipboard", "notifications", "osd", "dark"]
+tags = ["subshell", "bar", "lockscreen", "launcher", "dock", "power-menu", "clipboard", "notifications", "osd", "widgets", "dark"]
 origin = "upstream"
 upstream = "https://github.com/Trendorin/yami"
 ryoku = "2.0"
@@ -26,24 +26,6 @@ frameHost = "each"
 owns = ["notifications", "osd"]
 modules = []
 barScreenshots = []
-
-[[fonts]]
-family = "Tiny5"
-files = ["data/fonts/Tiny5.ttf"]
-license = "OFL-1.1"
-licenseFile = "data/fonts/OFL-tiny5.txt"
-
-[[fonts]]
-family = "DotGothic16"
-files = ["data/fonts/DotGothic16-Regular.ttf"]
-license = "OFL-1.1"
-licenseFile = "data/fonts/OFL-dotgothic16.txt"
-
-[[fonts]]
-family = "Terminess Nerd Font Mono"
-files = ["data/fonts/TerminessNerdFontMono-Regular.ttf", "data/fonts/TerminessNerdFontMono-Bold.ttf"]
-license = "OFL-1.1"
-licenseFile = "data/fonts/OFL-terminess.txt"
 
 [[provides.settings]]
 id = "yami-settings"
@@ -85,3 +67,16 @@ id = "yami-osd"
 name = "Yami OSD"
 description = "Minimal Yami-styled volume/brightness OSD."
 entry = "qml/components/osd/yami-osd/Main.qml"
+
+[[provides.lockscreen]]
+id = "yami-lockscreen"
+name = "Yami Lock Screen"
+description = "Yami's lock face inside Ryoku's lock: 闇 kanji, clock, date, password field."
+entry = "qml/components/lockscreen/yami-lockscreen/Main.qml"
+
+[[provides.desktopWidgets]]
+id = "yami-widgets"
+name = "Yami Widgets"
+description = "Yami-styled desktop widgets: clock, system graph, weather."
+roster = "qml/components/desktopWidgets/yami-widgets/roster.json"
+widget = "qml/components/desktopWidgets/yami-widgets/Widget.qml"

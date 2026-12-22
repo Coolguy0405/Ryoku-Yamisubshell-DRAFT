@@ -1,14 +1,19 @@
 {
   "components": {
     "bar": "yami",
+    "dock": "yami-dock",
     "launcher": "yami-launcher",
     "clipboard": "yami-clipboard",
     "powerMenu": "yami-powermenu",
     "notification": "yami-notifications",
-    "osd": "yami-osd"
+    "osd": "yami-osd",
+    "lockscreen": "yami-lockscreen"
   },
   "settings": {
     "showActiveWindow": true,
-    "showClock": true
+    "showClock": true,
+    "floatBar": false,
+    "clockDate": true,
+    "clockSeconds": false
   }
 }
