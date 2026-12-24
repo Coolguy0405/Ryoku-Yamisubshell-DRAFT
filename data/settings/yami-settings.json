@@ -7,7 +7,8 @@
       "title": "Bar",
       "icon": "dock_to_bottom",
       "sections": [
-        {"id": "layout", "title": "Layout"}
+        {"id": "layout", "title": "Layout"},
+        {"id": "clock", "title": "Clock"}
       ],
       "rows": [
         {
@@ -36,7 +37,7 @@
         },
         {
           "id": "clockDate",
-          "section": "layout",
+          "section": "clock",
           "label": "Show date on clock",
           "control": "toggle",
           "key": "clockDate",
@@ -44,11 +45,61 @@
         },
         {
           "id": "clockSeconds",
-          "section": "layout",
+          "section": "clock",
           "label": "Show seconds on clock",
           "control": "toggle",
           "key": "clockSeconds",
           "default": false
+        },
+        {
+          "id": "powerProfileLabels",
+          "section": "layout",
+          "label": "Power profile labels",
+          "control": "segmented",
+          "key": "powerProfileLabels",
+          "default": "readable",
+          "options": [
+            {"value": "readable", "label": "Readable (Balanced / Performance / Power Saver)"},
+            {"value": "compact", "label": "Compact (nehta / cton / …)"}
+          ],
+          "detail": "How power profiles show on the bar. Compact mirrors upstream yami; Readable is self-explanatory."
+        }
+      ]
+    },
+    {
+      "id": "unavailable",
+      "title": "Unavailable in Ryoku",
+      "icon": "block",
+      "sections": [
+        {"id": "upstream", "title": "Upstream-only features"}
+      ],
+      "rows": [
+        {
+          "id": "noteLockSounds",
+          "section": "upstream",
+          "label": "Lock screen sounds",
+          "control": "toggle",
+          "key": "lockSounds",
+          "default": false,
+          "detail": "Not available in Ryoku — upstream yami plays sounds on lock/unlock; Ryoku owns the lock process and has no sound API for subshells."
+        },
+        {
+          "id": "noteLockWallpaper",
+          "section": "upstream",
+          "label": "Lock wallpaper backgrounds",
+          "control": "toggle",
+          "key": "lockWallpaper",
+          "default": false,
+          "detail": "Not available in Ryoku — upstream draws wallpaper behind the lock face; Ryoku's lock screen shows its own wallpaper."
+        },
+        {
+          "id": "noteThemeTabs",
+          "section": "upstream",
+          "label": "Theme / colour tabs in Settings",
+          "control": "toggle",
+          "key": "themeTabs",
+          "default": false,
+          "detail": "Not available in Ryoku — upstream yami has full theme editing; here colours live in Ryoku Settings › Appearance."
         }
       ]
     }

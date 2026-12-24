@@ -23,6 +23,7 @@ clipboard = "Reads and copies clipboard history entries when the Yami clipboard 
 entry = "qml/components/bar/yami/Main.qml"
 standaloneBar = true
 frameHost = "each"
+componentsOnly = true
 owns = ["notifications", "osd"]
 modules = []
 barScreenshots = []
@@ -31,12 +32,6 @@ barScreenshots = []
 id = "yami-settings"
 name = "Yami"
 file = "data/settings/yami-settings.json"
-
-[[provides.preset]]
-id = "yami-default"
-name = "Yami"
-description = "Yami-inspired bar, launcher, power menu, clipboard, notifications and OSD."
-file = "data/presets/yami-default.json"
 
 [[provides.launcher]]
 id = "yami-launcher"
