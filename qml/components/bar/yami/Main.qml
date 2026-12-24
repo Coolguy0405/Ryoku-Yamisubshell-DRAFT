@@ -9,14 +9,14 @@ import shell.services as R
 Scope {
     id: root
 
+    // The screen Ryoku's bar Frame hosts this copy on. frameHost = "each"
+    // loads the entry once per monitor and hands it the screen as modelData;
+    // the window below must bind to THAT screen only, never to all screens.
+    property var modelData: null
+
     // Yami defaults (config.rs)
     property var leftMods: ["launcher","sep","workspaces","sep","mode"]
-    readonly property var centerMods: root.showActiveWindow ? ["tasks"] : []
     property var baseRightMods: ["tray","sep","net","kb","cpu","ram","bat","profile","sep","vol","bright","sep","clock","sep","control","settings","power"]
-    readonly property var rightMods: baseRightMods.filter(function (m) {
-        return root.showClock || m !== "clock";
-    })
-    readonly property bool floatBar: yamiSettings.floatBar
     property int barWidthPc: 100
     property int barMargin: 0
     property int barPadL: 6
@@ -27,10 +27,36 @@ Scope {
     property int sepW: 10
     property string sepStyle: "dots" // dots|line|blocks|gap
     property string sepColorMode: "border" // border|accent|dim
-    property bool clockDate: true
-    property bool clockSeconds: false
     property string barPos: "top" // top/bottom for now
 
+    // Item settings, written by Ryoku Settings > Desktop > Subshell settings
+    // into ~/.config/ryoku/subshells/yami/settings.json.
+    FileView {
+        id: settingsFile
+        blockLoading: true
+        path: (Quickshell.env("XDG_CONFIG_HOME") || Quickshell.env("HOME") + "/.config")
+              + "/ryoku/subshells/yami/settings.json"
+        watchChanges: true
+        printErrors: false
+        onFileChanged: reload()
+        adapter: JsonAdapter {
+            id: yamiSettings
+            property bool showActiveWindow: true
+            property bool showClock: true
+            property bool floatBar: false
+            property bool clockDate: true
+            property bool clockSeconds: false
+        }
+    }
+    readonly property var centerMods: root.showActiveWindow ? ["tasks"] : []
+    readonly property var rightMods: baseRightMods.filter(function (m) {
+        return root.showClock || m !== "clock";
+    })
+    readonly property bool showActiveWindow: yamiSettings.showActiveWindow
+    readonly property bool showClock: yamiSettings.showClock
+    readonly property bool floatBar: yamiSettings.floatBar
+    readonly property bool clockDate: yamiSettings.clockDate
+    readonly property bool clockSeconds: yamiSettings.clockSeconds
     readonly property bool isStrip: !floatBar && barWidthPc >= 100
     readonly property int barH: 32
     readonly property int shade: isStrip ? 0 : 3
@@ -54,31 +80,6 @@ Scope {
     readonly property string pxFont: tiny5.status === FontLoader.Ready ? tiny5.name : "monospace"
     readonly property string jpName: jpFont.status === FontLoader.Ready ? jpFont.name : pxFont
 
-    // Item settings, written by Ryoku Settings > Desktop > Subshell settings
-    // into ~/.config/ryoku/subshells/yami/settings.json.
-    FileView {
-        id: settingsFile
-        blockLoading: true
-        path: (Quickshell.env("XDG_CONFIG_HOME") || Quickshell.env("HOME") + "/.config")
-              + "/ryoku/subshells/yami/settings.json"
-        watchChanges: true
-        printErrors: false
-        onFileChanged: reload()
-        adapter: JsonAdapter {
-            id: yamiSettings
-            property bool showActiveWindow: true
-            property bool showClock: true
-            property bool floatBar: false
-            property bool clockDate: true
-            property bool clockSeconds: false
-        }
-    }
-    readonly property bool showActiveWindow: yamiSettings.showActiveWindow
-    readonly property bool showClock: yamiSettings.showClock
-    readonly property bool floatBar: yamiSettings.floatBar
-    readonly property bool clockDate: yamiSettings.clockDate
-    readonly property bool clockSeconds: yamiSettings.clockSeconds
-
     function sepColor() {
         if (sepColorMode === "accent") return red;
         if (sepColorMode === "dim") return textFaint;
@@ -86,8 +87,14 @@ Scope {
     }
     function low() { return barPos === "bottom"; }
 
+    // Ryoku's bar Frame hosts one copy of this entry per monitor and passes
+    // its screen in as root.modelData. Bind the window to that screen only —
+    // never to Quickshell.screens, or every copy spawns a window on every
+    // monitor (the "two bars" bug). The Component wrapper also keeps win as
+    // the component root, so the panel properties below stay in scope for
+    // their unqualified references.
     Variants {
-        model: Quickshell.screens
+        model: root.modelData ? [root.modelData] : []
         delegate: Component {
             PanelWindow {
                 id: win
@@ -646,11 +653,15 @@ Scope {
                         Item {
                             property string prof: (R.PowerProfiles && R.PowerProfiles.profile) ? R.PowerProfiles.profile : "balanced"
                             property bool present: !!(R.PowerProfiles && R.PowerProfiles.available)
-                            width: 14; height: root.barH
-                            Icon7 {
+                            property bool readable: (yamiSettings && yamiSettings.powerProfileLabels) === "readable"
+                            property string label: readable ? (prof === "balanced" ? "Bal" : (prof === "performance" ? "Perf" : "PwrS")) : (prof === "power-saver" ? "leaf" : (prof === "performance" ? "bolt" : "gauge"))
+                            property string icon: prof === "power-saver" ? "leaf" : (prof === "performance" ? "bolt" : "gauge")
+                            width: readable ? 40 : 14; height: root.barH
+                            Row {
                                 anchors.centerIn: parent
-                                name: prof === "power-saver" ? "leaf" : (prof === "performance" ? "bolt" : "gauge")
-                                c: maProf.containsMouse ? root.text : (!present ? root.textFaint : (prof === "performance" ? root.red : (prof === "power-saver" ? root.ok : root.textDim)))
+                                spacing: 2
+                                Icon7 { name: icon; c: maProf.containsMouse ? root.text : (!present ? root.textFaint : (prof === "performance" ? root.red : (prof === "power-saver" ? root.ok : root.textDim))); anchors.verticalCenter: parent.verticalCenter }
+                                PxText { visible: readable; text: readable ? label : ""; color: maProf.containsMouse ? root.text : (!present ? root.textFaint : (prof === "performance" ? root.red : (prof === "power-saver" ? root.ok : root.textDim))); anchors.verticalCenter: parent.verticalCenter }
                             }
                             MouseArea {
                                 id: maProf; anchors.fill: parent; hoverEnabled: true; cursorShape: Qt.PointingHandCursor
@@ -749,7 +760,7 @@ Scope {
                             Rectangle { anchors.fill: parent; color: maC.containsMouse ? root.surfaceHi : "transparent"; border.width: maC.containsMouse ? 1 : 0; border.color: root.border }
                             Icon7 { anchors.centerIn: parent; name: "sliders"; c: maC.containsMouse ? root.text : root.textDim }
                             MouseArea { id: maC; anchors.fill: parent; hoverEnabled: true; cursorShape: Qt.PointingHandCursor
-                                onClicked: if (R.ShellState && R.ShellState.requestSurface) R.ShellState.requestSurface("yamiPowerMenu", win.modelData.name, null)
+                                onClicked: if (R.ShellState && R.ShellState.requestSurface) R.ShellState.requestSurface("sidebar-left", win.modelData.name, null)
                             }
                         }
                     }
@@ -760,7 +771,7 @@ Scope {
                             Rectangle { anchors.fill: parent; color: maS.containsMouse ? root.surfaceHi : "transparent"; border.width: maS.containsMouse ? 1 : 0; border.color: root.border }
                             Icon7 { anchors.centerIn: parent; name: "gear"; c: maS.containsMouse ? root.text : root.textDim }
                             MouseArea { id: maS; anchors.fill: parent; hoverEnabled: true; cursorShape: Qt.PointingHandCursor
-                                onClicked: if (R.ShellState && R.ShellState.requestSurface) R.ShellState.requestSurface("appsHub", win.modelData.name, null)
+                                onClicked: if (R.ShellState && R.ShellState.requestSurface) R.ShellState.requestSurface("settings", win.modelData.name, null)
                             }
                         }
                     }
@@ -771,7 +782,7 @@ Scope {
                             Rectangle { anchors.fill: parent; color: maP.containsMouse ? root.surfaceHi : "transparent"; border.width: maP.containsMouse ? 1 : 0; border.color: root.border }
                             Icon7 { anchors.centerIn: parent; name: "power"; c: root.ember }
                             MouseArea { id: maP; anchors.fill: parent; hoverEnabled: true; cursorShape: Qt.PointingHandCursor
-                                onClicked: if (R.ShellState && R.ShellState.requestSurface) R.ShellState.requestSurface("yamiPowerMenu", win.modelData.name, null)
+                                onClicked: if (R.ShellState && R.ShellState.requestSurface) R.ShellState.requestSurface("power", win.modelData.name, null)
                             }
                         }
                     }
